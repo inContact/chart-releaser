@@ -8,6 +8,7 @@ on:
 jobs:
   release:
     runs-on: linux-static-2core  # was: ubuntu-latest
+    timeout-minutes: 20
 
     permissions:
       id-token: write
